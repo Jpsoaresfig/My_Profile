@@ -355,6 +355,8 @@ const pt = {
     copy: 'Copiar e-mail',
     copied: 'Copiado!',
     sendEmail: 'Enviar e-mail',
+    whatsapp: 'Chamar no WhatsApp',
+    whatsappMessage: 'Olá João Pedro! Vi seu portfólio e gostaria de conversar.',
     footerRole: 'Desenvolvedor Full Stack · Granada, Espanha',
     cv: 'Baixar CV',
     built: 'Projetado & desenvolvido com',

@@ -5,7 +5,7 @@ import { scrollToTarget } from '../../lib/smoothScroll'
 import { useI18n } from '../../i18n/context'
 import { track } from '../../lib/analytics'
 import CvLink from '../shared/CvLink'
-import { ArrowUp, CheckIcon, CopyIcon, GitHubIcon, LinkedInIcon, MailIcon } from '../shared/Icons'
+import { ArrowUp, CheckIcon, CopyIcon, GitHubIcon, LinkedInIcon, MailIcon, WhatsAppIcon } from '../shared/Icons'
 
 function CopyEmail() {
   const { t } = useI18n()
@@ -50,6 +50,7 @@ export default function ConnectSection() {
     { href: CONTACT.github, label: 'GitHub', Icon: GitHubIcon, external: true },
     { href: `mailto:${CONTACT.email}`, label: c.sendEmail, Icon: MailIcon },
   ]
+  const whatsappHref = `https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(c.whatsappMessage)}`
   const toTop = (e) => {
     e.preventDefault()
     scrollToTarget(0)
@@ -93,6 +94,19 @@ export default function ConnectSection() {
         <ul className="mt-10 flex flex-wrap justify-center gap-3 sm:gap-4">
           <li>
             <CvLink className="btn btn-primary btn-lg" where="contact" />
+          </li>
+          <li>
+            <a
+              href={whatsappHref}
+              className="btn btn-whatsapp btn-lg"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => track('whatsapp_click')}
+            >
+              <WhatsAppIcon />
+              {c.whatsapp}
+              <span className="sr-only">{t.common.newTab}</span>
+            </a>
           </li>
           {socials.map(({ href, label, Icon, external }) => (
             <li key={label}>

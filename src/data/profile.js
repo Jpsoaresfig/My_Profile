@@ -3,6 +3,7 @@
 
 export const CONTACT = {
   email: 'jpbusinesss@hotmail.com',
+  whatsapp: '34678624613',
   linkedin: 'https://linkedin.com/in/joaopedrosoaresfigueiredo',
   github: 'https://github.com/Jpsoaresfig',
   // One PDF per site language, exported from the CV .docx (ES original, PT/EN translated).
