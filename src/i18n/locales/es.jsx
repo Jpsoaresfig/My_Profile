@@ -311,7 +311,7 @@ const es = {
         challenge: 'Orientar un proceso oficial sin inventar nada: cada regla necesita fuente y fecha de revisión, nada se marca como hecho sin la confirmación del estudiante, y la IA no puede prometer plaza ni visado, filtrar datos ni citar enlaces, misiones o plazos que no existen.',
         solution: 'Convertí el proceso real en Viaje → Rondas → Misiones, con un motor que calcula progreso, dependencias y plazos a partir de hechos. Un Radar recoge el catálogo y el calendario oficiales (138 másteres de la UGR y fichas del DUA), con revisión humana antes de publicar. El Mentor es un agente con 34 herramientas que sigue las mismas reglas que las pantallas: consulta al instante y convierte toda escritura en una propuesta que el estudiante confirma. Funciona con Claude o con un modelo local (Qwen3 8B en Ollama) y RAG híbrido (BM25 + embeddings) sobre ~450 fragmentos revisados, con guardas de salida contra filtración del prompt, promesas, acciones falsas y enlaces inventados. Incluye además agenda con IA, planificador financiero, cartera de documentos cifrada, alojamiento y viaje.',
         result: 'En producción en Vercel con Supabase y cubierto por 252 tests automatizados. En la evaluación con el modelo local, el RAG híbrido acertó el 96% en el top-3 (frente al 79% de la búsqueda solo por palabras) y el Mentor cumplió el 93–98% de los criterios, sin ningún fallo de seguridad.',
-        highlight: { value: '96%', label: 'de acierto del RAG en el top-3 · frente al 79% de la búsqueda por palabras' },
+        highlight: { value: '252', label: 'tests automatizados · viaje, IA, finanzas y seguridad' },
       },
     },
     allRepos: 'Todos los repositorios',

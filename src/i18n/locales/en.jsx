@@ -311,7 +311,7 @@ const en = {
         challenge: 'Guide people through an official process without making anything up: every rule needs a source and a review date, nothing is marked done without the student’s confirmation, and the AI must never promise a place or a visa, leak data or cite links, missions or deadlines that don’t exist.',
         solution: 'I turned the real process into Journey → Rounds → Missions, with an engine that computes progress, dependencies and deadlines from facts. A Radar collects the official catalog and calendar (138 UGR master’s programs and DUA program sheets), with human review before anything is published. The Mentor is an agent with 34 tools that follows the same rules as the screens: reads run immediately and every write becomes a proposal the student confirms. It runs on Claude or a local model (Qwen3 8B on Ollama) with hybrid RAG (BM25 + embeddings) over ~450 reviewed passages, plus output guards against prompt leaks, promises, fake actions and invented links. It also includes an AI planner, financial planner, encrypted document wallet, housing and travel.',
         result: 'Live on Vercel with Supabase and covered by 252 automated tests. In the evaluation with the local model, hybrid RAG reached 96% top-3 accuracy (vs. 79% for keyword-only search) and the Mentor met 93–98% of the criteria, with no safety failures.',
-        highlight: { value: '96%', label: 'RAG top-3 accuracy · vs. 79% for keyword search' },
+        highlight: { value: '252', label: 'automated tests · journey, AI, finance and security' },
       },
     },
     allRepos: 'All repositories',
