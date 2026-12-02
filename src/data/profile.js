@@ -75,6 +75,15 @@ export const PROJECTS = [
     color: '#7ed957',
     star: { x: 76, y: 26 },
   },
+  {
+    id: 'estuvia',
+    shot: '/projects/estuvia.webp',
+    title: 'Estuvia',
+    stack: ['Node.js', 'Express', 'JavaScript', 'Supabase', 'PostgreSQL', 'Claude', 'Ollama', 'Qwen3', 'RAG', 'Zod', 'Vercel'],
+    demo: 'https://estuvia-pi.vercel.app/#/',
+    color: '#2dd4bf',
+    star: { x: 84, y: 72 },
+  },
 ]
 
 export const OPEN_SOURCE = [
